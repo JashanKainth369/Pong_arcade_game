@@ -2,10 +2,6 @@
 
 A modern take on the classic Pong game, built with Python's Turtle graphics module — featuring neon visuals, dynamic ball speed, and arcade-style effects.
 
-## Preview
-
-![Pong Game Screenshot](screenshots/gameplay.png)
-
 <!-- Or for a GIF:
 ![Pong Game Demo](screenshots/gameplay.gif)
 -->
@@ -71,5 +67,3 @@ pong-game/
 - Single-player mode with AI opponent
 - Proper in-game restart (currently exits on click)
 
-## License
-MIT
